@@ -1,0 +1,155 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "your-package-name"
+version = "0.1.0"
+description = "Your project description"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+maintainers = [
+    {name = "Your Name", email = "you@example.com"}
+]
+keywords = ["python", "automation", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    # Runtime dependencies go here
+    # "click>=8.0",
+    # "httpx>=0.25",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "pytest-mock>=3.12",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "pre-commit>=3.6",
+    "sphinx>=7.3",
+    "sphinx-autodoc2>=2.7",
+    "furo>=2024.7",
+    "myst-parser>=2.0",
+    "sphinx-copybutton>=0.5",
+    "python-semantic-release>=9.0",
+]
+docs = [
+    "sphinx>=7.3",
+    "sphinx-autodoc2>=2.7",
+    "furo>=2024.7",
+    "myst-parser>=2.0",
+    "sphinx-copybutton>=0.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/your-package-name"
+Repository = "https://github.com/your-username/your-package-name"
+Documentation = "https://your-username.github.io/your-package-name/"
+Issues = "https://github.com/your-username/your-package-name/issues"
+Changelog = "https://github.com/your-username/your-package-name/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+source = "src/your_package_name/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/your_package_name"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "ARG", # flake8-unused-arguments
+    "PTH", # flake8-use-pathlib
+    "T20", # flake8-print
+]
+ignore = [
+    "E501",  # line too long (handled by formatter)
+    "B008",  # function calls in default argument
+]
+exclude = ["dist", "build", ".venv", "docs/_build"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = true
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+strict_equality = true
+exclude = ["docs", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-ra -q --strict-markers --strict-config"
+markers = [
+    "slow: marks tests as slow",
+    "integration: marks tests as integration tests",
+]
+
+[tool.coverage.run]
+source = ["src/your_package_name"]
+omit = ["tests/*", "*/conftest.py"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+]
+
+[tool.sphinx-autodoc2]
+packages = [
+    {path = "../src/your_package_name", module = "your_package_name", autoapi = true}
+]
+output = "_api"
+docstring_style = "google"
+generate = ["stubs", "rst"]
+
+[tool.semantic_release]
+version_source = "hatch"
+version_toml = "pyproject.toml"
+changelog_file = "CHANGELOG.md"
+commit_parser = "angular"
+changelog_template = "default"
+branch = "main"
+tag_format = "v{version}"
+upload = true
+assets = ["dist/*"]
+build_command = "hatch build"
+publish = true
