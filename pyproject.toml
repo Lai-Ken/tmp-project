@@ -69,6 +69,10 @@ source = "src/your_package_name/__init__.py"
 [tool.hatch.build.targets.wheel]
 packages = ["src/your_package_name"]
 
+# Include py.typed for PEP 561 compliance (typed package marker)
+[tool.hatch.build.targets.wheel.force-include]
+"src/your_package_name/py.typed" = "your_package_name/py.typed"
+
 [tool.ruff]
 target-version = "py310"
 line-length = 100
