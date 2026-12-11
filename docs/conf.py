@@ -16,13 +16,13 @@ extensions = [
     "sphinx.ext.napoleon",
     "sphinx.ext.viewcode",
     "sphinx.ext.intersphinx",
-    "sphinx_autodoc2",
+    "autodoc2",
     "myst_parser",
     "sphinx_copybutton",
 ]
 
 templates_path = ["_templates"]
-exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
+exclude_patterns = ["_build", "Thumbs.db", ".DS_Store", "_api/index.rst"]
 
 html_theme = "furo"
 html_title = "tmp-project Documentation"
@@ -46,32 +46,18 @@ html_theme_options = {
     ],
 }
 
-myst_enable_extensions = [
-    "colon_fence",
-    "deflist",
-    "tasklist",
-]
+myst_enable_extensions = ["colon_fence", "deflist", "tasklist"]
 
-intersphinx_mapping = {
-    "python": ("https://docs.python.org/3", None),
-}
+intersphinx_mapping = {"python": ("https://docs.python.org/3", None)}
 
 nitpicky = True
-nitpick_ignore = [
-    ("py:class", "optional"),
-]
+nitpick_ignore = [("py:class", "optional")]
 
 copybutton_prompt_text = r">>> |\.\.\. |\$ |In \[\d*\]: | {2,5}\.\.\.: | {5,8}: "
 copybutton_prompt_is_regexp = True
 
-autodoc2_packages = [
-    {
-        "path": "../src/tmp_project",
-        "module": "tmp_project",
-        "autoapi": True,
-    }
-]
+autodoc2_packages = [{"path": "../src/tmp_project", "module": "tmp_project"}]
 autodoc2_output_dir = "_api"
 autodoc2_docstring_parser = "google"
 autodoc2_render_plugin = "myst"
-autodoc2_generate = ["stubs", "rst"]
+autodoc2_generate = []

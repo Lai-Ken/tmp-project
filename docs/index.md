@@ -48,7 +48,7 @@ guide/configuration
 :maxdepth: 2
 :caption: API Reference
 
-_api/tmp_project
+_api/tmp_project/tmp_project
 ```
 
 ```{toctree}

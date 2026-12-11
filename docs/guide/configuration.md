@@ -28,8 +28,5 @@ color = true
 ```python
 from tmp_project import configure
 
-configure(
-    debug=True,
-    default_name="User",
-)
+configure(debug=True, default_name="User")
 ```

@@ -39,4 +39,3 @@ See [Configuration](configuration.md) for environment variables and config file 
 
 ## Examples
 
-See the [examples](../examples/) directory for more complete usage examples.

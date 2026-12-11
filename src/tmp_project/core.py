@@ -2,6 +2,7 @@
 Core functionality for tmp-project.
 """
 
+
 def main() -> str:
     """Return a greeting message.
 
