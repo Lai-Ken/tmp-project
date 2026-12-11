@@ -146,13 +146,14 @@ generate = ["stubs", "rst"]
 
 [tool.semantic_release]
 version_source = "hatch"
-version_toml = "pyproject.toml"
+version_toml = ["pyproject.toml:project.version"]
 changelog_file = "CHANGELOG.md"
-commit_parser = "angular"
+commit_parser = "conventional"
 changelog_template = "default"
 branch = "main"
 tag_format = "v{version}"
-upload = true
-assets = ["dist/*"]
 build_command = "hatch build"
-publish = true
+
+[tool.semantic_release.publish]
+upload_to_vcs_release = true
+dist_glob_patterns = ["dist/*"]
