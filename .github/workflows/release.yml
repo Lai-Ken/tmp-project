@@ -26,7 +26,7 @@ jobs:
           python-version: "3.12"
           cache: "pip"
       - name: Install semantic-release
-        run: pip install python-semantic-release[github]
+        run: pip install python-semantic-release[github] hatch
       - name: Configure git
         run: |
           git config user.name "github-actions[bot]"
