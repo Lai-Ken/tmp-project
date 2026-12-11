@@ -56,7 +56,7 @@ jobs:
           cache: "pip"
       - run: pip install -e ".[dev]"
       - run: pytest --cov=tmp_project --cov-report=xml --cov-report=term-missing
-      - uses: codecov/codecov-action@v4
+      - uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./coverage.xml
