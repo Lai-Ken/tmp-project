@@ -16,7 +16,7 @@ Only the latest minor release receives security patches.
 Instead, report them privately via:
 
 - **Email**: security@your-domain.com (or your-email@example.com)
-- **GitHub Security Advisories**: [Report a vulnerability](https://github.com/your-username/your-package-name/security/advisories/new)
+- **GitHub Security Advisories**: [Report a vulnerability](https://github.com/Lai-Ken/tmp-project/security/advisories/new)
 
 ### What to Include
 
@@ -43,10 +43,10 @@ Instead, report them privately via:
 
 ## Security Best Practices for Users
 
-- Always install from PyPI: `pip install your-package-name`
+- Always install from PyPI: `pip install tmp-project`
 - Verify package hashes: `pip install --require-hashes -r requirements.txt`
 - Keep dependencies updated: run `pip-audit` regularly
-- Pin versions in production: `your-package-name==0.1.2`
+- Pin versions in production: `tmp-project==0.1.2`
 
 ## Security Tooling in CI
 

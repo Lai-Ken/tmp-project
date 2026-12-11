@@ -1,24 +1,24 @@
 """Tests for core module."""
 
 import pytest
-from your_package_name.core import main, greet
+from tmp_project.core import main, greet
 
 
 def test_main() -> None:
     """Test main function returns expected greeting."""
-    assert main() == "Hello from your-package-name!"
+    assert main() == "Hello from tmp-project!"
 
 
 def test_greet() -> None:
     """Test greet function returns personalized greeting."""
-    assert greet("Alice") == "Hello, Alice! Welcome to your-package-name."
-    assert greet("Bob") == "Hello, Bob! Welcome to your-package-name."
+    assert greet("Alice") == "Hello, Alice! Welcome to tmp-project."
+    assert greet("Bob") == "Hello, Bob! Welcome to tmp-project."
 
 
 @pytest.mark.parametrize("name,expected", [
-    ("Alice", "Hello, Alice! Welcome to your-package-name."),
-    ("Bob", "Hello, Bob! Welcome to your-package-name."),
-    ("", "Hello, ! Welcome to your-package-name."),
+    ("Alice", "Hello, Alice! Welcome to tmp-project."),
+    ("Bob", "Hello, Bob! Welcome to tmp-project."),
+    ("", "Hello, ! Welcome to tmp-project."),
 ])
 def test_greet_parametrized(name: str, expected: str) -> None:
     """Test greet with various names."""

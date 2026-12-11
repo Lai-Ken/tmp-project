@@ -43,7 +43,7 @@ jobs:
           python-version: "3.12"
           cache: "pip"
       - run: pip install -e ".[dev]"
-      - run: mypy src/your_package_name
+      - run: mypy src/tmp_project
 
   test:
     name: Test (pytest)
@@ -55,7 +55,7 @@ jobs:
           python-version: "3.12"
           cache: "pip"
       - run: pip install -e ".[dev]"
-      - run: pytest --cov=your_package_name --cov-report=xml --cov-report=term-missing
+      - run: pytest --cov=tmp_project --cov-report=xml --cov-report=term-missing
       - uses: codecov/codecov-action@v4
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
@@ -90,7 +90,7 @@ jobs:
           python-version: "3.12"
           cache: "pip"
       - run: pip install bandit[toml]
-      - run: bandit -r src/your_package_name -f json -o bandit.json || true
+      - run: bandit -r src/tmp_project -f json -o bandit.json || true
       - name: Upload SARIF
         uses: github/codeql-action/upload-sarif@v3
         if: always()

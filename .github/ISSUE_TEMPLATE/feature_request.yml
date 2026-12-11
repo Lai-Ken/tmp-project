@@ -37,7 +37,7 @@ body:
       label: Usage Examples
       description: Show how the feature would be used in code
       placeholder: |
-        from your_package_name import greet
+        from tmp_project import greet
         greet("Alice", uppercase=True)  # "HELLO, ALICE!"
       render: python
     validations:

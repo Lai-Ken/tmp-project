@@ -1,5 +1,5 @@
 """
-Core functionality for your-package-name.
+Core functionality for tmp-project.
 """
 
 def main() -> str:
@@ -8,7 +8,7 @@ def main() -> str:
     Returns:
         A friendly greeting string.
     """
-    return "Hello from your-package-name!"
+    return "Hello from tmp-project!"
 
 
 def greet(name: str) -> str:
@@ -20,4 +20,4 @@ def greet(name: str) -> str:
     Returns:
         A personalized greeting string.
     """
-    return f"Hello, {name}! Welcome to your-package-name."
+    return f"Hello, {name}! Welcome to tmp-project."

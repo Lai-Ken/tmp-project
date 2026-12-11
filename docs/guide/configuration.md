@@ -5,14 +5,14 @@
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `YOUR_PACKAGE_NAME_DEBUG` | Enable debug logging | `false` |
-| `YOUR_PACKAGE_NAME_CONFIG` | Path to config file | `~/.config/your-package-name/config.toml` |
+| `YOUR_PACKAGE_NAME_CONFIG` | Path to config file | `~/.config/tmp-project/config.toml` |
 
 ## Configuration File
 
-Create a config file at `~/.config/your-package-name/config.toml`:
+Create a config file at `~/.config/tmp-project/config.toml`:
 
 ```toml
-# ~/.config/your-package-name/config.toml
+# ~/.config/tmp-project/config.toml
 
 [general]
 debug = false
@@ -26,7 +26,7 @@ color = true
 ## Programmatic Configuration
 
 ```python
-from your_package_name import configure
+from tmp_project import configure
 
 configure(
     debug=True,

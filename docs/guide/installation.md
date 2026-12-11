@@ -8,22 +8,22 @@
 ## Install from PyPI
 
 ```bash
-pip install your-package-name
+pip install tmp-project
 ```
 
 ## Install from Source
 
 ```bash
-git clone https://github.com/your-username/your-package-name.git
-cd your-package-name
+git clone https://github.com/Lai-Ken/tmp-project.git
+cd tmp-project
 pip install -e .
 ```
 
 ## Development Install
 
 ```bash
-git clone https://github.com/your-username/your-package-name.git
-cd your-package-name
+git clone https://github.com/Lai-Ken/tmp-project.git
+cd tmp-project
 pip install -e ".[dev]"
 ```
 
@@ -32,6 +32,6 @@ This installs the package in editable mode with all development dependencies (py
 ## Verify Installation
 
 ```python
-python -c "from your_package_name import main; print(main())"
-# Output: Hello from your-package-name!
+python -c "from tmp_project import main; print(main())"
+# Output: Hello from tmp-project!
 ```

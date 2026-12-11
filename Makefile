@@ -11,7 +11,7 @@ test:  ## Run tests
 	pytest
 
 test-cov:  ## Run tests with coverage
-	pytest --cov=your_package_name --cov-report=term-missing --cov-report=html
+	pytest --cov=tmp_project --cov-report=term-missing --cov-report=html
 
 lint:  ## Run linter (ruff)
 	ruff check .
@@ -20,7 +20,7 @@ format:  ## Format code (ruff)
 	ruff format .
 
 typecheck:  ## Run type checker (mypy)
-	mypy src/your_package_name
+	mypy src/tmp_project
 
 check: lint format typecheck test  ## Run all checks
 

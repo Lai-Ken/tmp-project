@@ -7,10 +7,10 @@
 Returns a simple greeting message.
 
 ```python
-from your_package_name import main
+from tmp_project import main
 
 message = main()
-print(message)  # "Hello from your-package-name!"
+print(message)  # "Hello from tmp-project!"
 ```
 
 ### `greet(name)`
@@ -18,10 +18,10 @@ print(message)  # "Hello from your-package-name!"
 Returns a personalized greeting for the given name.
 
 ```python
-from your_package_name import greet
+from tmp_project import greet
 
 message = greet("Alice")
-print(message)  # "Hello, Alice! Welcome to your-package-name."
+print(message)  # "Hello, Alice! Welcome to tmp-project."
 ```
 
 ## Advanced Usage
@@ -29,8 +29,8 @@ print(message)  # "Hello, Alice! Welcome to your-package-name."
 ### As a CLI Tool (if implemented)
 
 ```bash
-your-package-name --help
-your-package-name greet --name "World"
+tmp-project --help
+tmp-project greet --name "World"
 ```
 
 ### Configuration

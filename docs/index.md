@@ -1,11 +1,11 @@
-# your-package-name Documentation
+# tmp-project Documentation
 
-**your-package-name** - A short description of what your package does.
+**tmp-project** - A short description of what your package does.
 
-[![PyPI version](https://img.shields.io/pypi/v/your-package-name.svg)](https://pypi.org/project/your-package-name/)
-[![Python versions](https://img.shields.io/pypi/pyversions/your-package-name.svg)](https://pypi.org/project/your-package-name/)
-[![License](https://img.shields.io/github/license/your-username/your-package-name.svg)](https://github.com/your-username/your-package-name/blob/main/LICENSE)
-[![Tests](https://github.com/your-username/your-package-name/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/your-package-name/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/tmp-project.svg)](https://pypi.org/project/tmp-project/)
+[![Python versions](https://img.shields.io/pypi/pyversions/tmp-project.svg)](https://pypi.org/project/tmp-project/)
+[![License](https://img.shields.io/github/license/Lai-Ken/tmp-project.svg)](https://github.com/Lai-Ken/tmp-project/blob/main/LICENSE)
+[![Tests](https://github.com/Lai-Ken/tmp-project/actions/workflows/ci.yml/badge.svg)](https://github.com/Lai-Ken/tmp-project/actions/workflows/ci.yml)
 
 ---
 
@@ -14,21 +14,21 @@
 ### Installation
 
 ```bash
-pip install your-package-name
+pip install tmp-project
 ```
 
 ### Basic Usage
 
 ```python
-from your_package_name import main, greet
+from tmp_project import main, greet
 
 # Simple greeting
 print(main())
-# Output: Hello from your-package-name!
+# Output: Hello from tmp-project!
 
 # Personalized greeting
 print(greet("Alice"))
-# Output: Hello, Alice! Welcome to your-package-name.
+# Output: Hello, Alice! Welcome to tmp-project.
 ```
 
 ---
@@ -48,7 +48,7 @@ guide/configuration
 :maxdepth: 2
 :caption: API Reference
 
-_api/your_package_name
+_api/tmp_project
 ```
 
 ```{toctree}
@@ -64,7 +64,7 @@ license
 
 ## Links
 
-- **Repository**: [GitHub](https://github.com/your-username/your-package-name)
-- **Issues**: [Bug Reports & Feature Requests](https://github.com/your-username/your-package-name/issues)
-- **Changelog**: [CHANGELOG.md](https://github.com/your-username/your-package-name/blob/main/CHANGELOG.md)
-- **PyPI**: [Package Index](https://pypi.org/project/your-package-name/)
+- **Repository**: [GitHub](https://github.com/Lai-Ken/tmp-project)
+- **Issues**: [Bug Reports & Feature Requests](https://github.com/Lai-Ken/tmp-project/issues)
+- **Changelog**: [CHANGELOG.md](https://github.com/Lai-Ken/tmp-project/blob/main/CHANGELOG.md)
+- **PyPI**: [Package Index](https://pypi.org/project/tmp-project/)

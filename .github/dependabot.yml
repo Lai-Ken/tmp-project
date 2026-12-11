@@ -36,9 +36,9 @@ updates:
       - "dependencies"
       - "automated"
     reviewers:
-      - "your-username"
+      - "Lai-Ken"
     assignees:
-      - "your-username"
+      - "Lai-Ken"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -55,6 +55,6 @@ updates:
       - "github-actions"
       - "automated"
     reviewers:
-      - "your-username"
+      - "Lai-Ken"
     assignees:
-      - "your-username"
+      - "Lai-Ken"

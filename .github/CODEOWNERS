@@ -1,20 +1,20 @@
 # Global owners - all changes require review from these users
-* @your-username
+* @Lai-Ken
 
 # Critical configuration files - require explicit approval
-/.github/ @your-username
-/pyproject.toml @your-username
-/.pre-commit-config.yaml @your-username
-/Makefile @your-username
+/.github/ @Lai-Ken
+/pyproject.toml @Lai-Ken
+/.pre-commit-config.yaml @Lai-Ken
+/Makefile @Lai-Ken
 
 # Source code - core maintainers
-/src/ @your-username
+/src/ @Lai-Ken
 
 # Documentation
-/docs/ @your-username
+/docs/ @Lai-Ken
 
 # Release workflow - extra scrutiny
-/.github/workflows/release.yml @your-username
+/.github/workflows/release.yml @Lai-Ken
 
 # Security-related files
-/SECURITY.md @your-username
+/SECURITY.md @Lai-Ken

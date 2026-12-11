@@ -1,12 +1,12 @@
 # Contributing Guide
 
-Thank you for considering contributing to **your-package-name**!
+Thank you for considering contributing to **tmp-project**!
 
 ## How to Contribute
 
 ### Reporting Bugs
 
-1. Check [existing issues](https://github.com/your-username/your-package-name/issues) first
+1. Check [existing issues](https://github.com/Lai-Ken/tmp-project/issues) first
 2. Create a new issue with:
    - Clear title and description
    - Steps to reproduce
@@ -30,7 +30,7 @@ Thank you for considering contributing to **your-package-name**!
    pip install -e ".[dev]"
    ruff check .
    ruff format --check .
-   mypy src/your_package_name
+   mypy src/tmp_project
    pytest
    ```
 5. Commit with [Conventional Commits](https://www.conventionalcommits.org/) messages:
@@ -45,8 +45,8 @@ Thank you for considering contributing to **your-package-name**!
 ## Development Setup
 
 ```bash
-git clone https://github.com/your-username/your-package-name.git
-cd your-package-name
+git clone https://github.com/Lai-Ken/tmp-project.git
+cd tmp-project
 pip install -e ".[dev]"
 pre-commit install
 ```
@@ -65,7 +65,7 @@ pre-commit install
 pytest
 
 # With coverage
-pytest --cov=your_package_name --cov-report=term-missing
+pytest --cov=tmp_project --cov-report=term-missing
 
 # Specific test file
 pytest tests/test_core.py

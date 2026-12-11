@@ -3,17 +3,17 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "your-package-name"
+name = "tmp-project"
 version = "0.1.0"
 description = "Your project description"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-    {name = "Your Name", email = "you@example.com"}
+    {name = "Lai-Ken", email = "lk20071110@qq.com"}
 ]
 maintainers = [
-    {name = "Your Name", email = "you@example.com"}
+    {name = "Lai-Ken", email = "lk20071110@qq.com"}
 ]
 keywords = ["python", "automation", "cli"]
 classifiers = [
@@ -57,21 +57,21 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/your-package-name"
-Repository = "https://github.com/your-username/your-package-name"
-Documentation = "https://your-username.github.io/your-package-name/"
-Issues = "https://github.com/your-username/your-package-name/issues"
-Changelog = "https://github.com/your-username/your-package-name/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Lai-Ken/tmp-project"
+Repository = "https://github.com/Lai-Ken/tmp-project"
+Documentation = "https://Lai-Ken.github.io/tmp-project/"
+Issues = "https://github.com/Lai-Ken/tmp-project/issues"
+Changelog = "https://github.com/Lai-Ken/tmp-project/blob/main/CHANGELOG.md"
 
 [tool.hatch.version]
-source = "src/your_package_name/__init__.py"
+source = "src/tmp_project/__init__.py"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/your_package_name"]
+packages = ["src/tmp_project"]
 
 # Include py.typed for PEP 561 compliance (typed package marker)
 [tool.hatch.build.targets.wheel.force-include]
-"src/your_package_name/py.typed" = "your_package_name/py.typed"
+"src/tmp_project/py.typed" = "tmp_project/py.typed"
 
 [tool.ruff]
 target-version = "py310"
@@ -125,7 +125,7 @@ markers = [
 ]
 
 [tool.coverage.run]
-source = ["src/your_package_name"]
+source = ["src/tmp_project"]
 omit = ["tests/*", "*/conftest.py"]
 
 [tool.coverage.report]
@@ -139,7 +139,7 @@ exclude_lines = [
 
 [tool.sphinx-autodoc2]
 packages = [
-    {path = "../src/your_package_name", module = "your_package_name", autoapi = true}
+    {path = "../src/tmp_project", module = "tmp_project", autoapi = true}
 ]
 output = "_api"
 docstring_style = "google"
